@@ -6,6 +6,7 @@ This repository contains Terraform infrastructure-as-code for deploying a contai
 
 - [Overview](#overview)
 - [Assumptions](#assumptions)
+- [Architecture](#architecture)
 - [Project Structure](#project-structure)
 - [Module Dependencies](#module-dependencies)
 - [How to Run Terraform Commands](#how-to-run-terraform-commands)
@@ -23,6 +24,10 @@ This infrastructure deploys a highly available, multi-tier application architect
 - **Security groups** with least-privilege access controls
 - **KMS encryption** for data at rest
 - **S3 backend** for Terraform state with DynamoDB locking
+
+## Architecture
+
+<img width="761" height="341" alt="arenko-test" src="https://github.com/user-attachments/assets/16726a3f-a5de-4091-bfb8-16c6b2793d38" />
 
 
 ## Assumptions
